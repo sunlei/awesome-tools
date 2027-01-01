@@ -607,6 +607,7 @@ TODO: 待补充。
 - [Nutanix Design](https://nutanix.design/)
 - [Sip](https://sipapp.io/) - 取色器。
 - [Sketch](https://www.sketch.com/) - 产品/设计工具。
+- [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## Development
 
