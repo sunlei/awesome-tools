@@ -603,6 +603,7 @@ TODO: 待补充。
 ## Design and Product
 
 - [Design Systems Repo](https://designsystemsrepo.com/)
+- [WhiteLabelSaaS](https://whitelabelsaas.io) - Curated B2B directory comparing 90+ white-label SaaS platforms for agencies with wholesale pricing and a free reseller margin calculator.
 - [Figma](https://www.figma.com/) - 产品/设计工具。
 - [Nutanix Design](https://nutanix.design/)
 - [Sip](https://sipapp.io/) - 取色器。
